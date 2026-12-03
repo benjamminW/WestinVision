@@ -116,8 +116,8 @@ window.WESTIN_REELS = [
       {
         title: "Alderperson Bell - Thanksgiving Dinner",
         facebookUrl: "https://www.facebook.com/reel/1484048110535934",
-        views: 4100,
-        likes: 132,
+        views: 4200,
+        likes: 133,
       },
       {
         title: "Alderperson Bell - Feeling Grateful",
