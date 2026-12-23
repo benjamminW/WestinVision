@@ -128,7 +128,7 @@ window.WESTIN_REELS = [
       {
         title: "Alderperson Bell - Be A Buddy, Not A Bully March",
         facebookUrl: "https://www.facebook.com/reel/982484807898471",
-        views: 9700,
+        views: 9800,
         likes: 332,
       },
       {
